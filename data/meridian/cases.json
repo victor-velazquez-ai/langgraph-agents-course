@@ -1,0 +1,21 @@
+[
+  {
+    "case_id": "MX-2048",
+    "summary": "Envío premium con 31 horas de retraso y solicitud de reembolso por USD 1,850.",
+    "risk": "high",
+    "allowed_actions": ["inspect", "draft", "request_approval"]
+  },
+  {
+    "case_id": "MX-2051",
+    "summary": "Daño visible reportado en el centro de distribución; monto en revisión.",
+    "risk": "medium",
+    "allowed_actions": ["inspect", "draft", "request_documents"]
+  },
+  {
+    "case_id": "MX-2057",
+    "summary": "Consulta preventiva de ubicación sin excepción activa.",
+    "risk": "low",
+    "allowed_actions": ["inspect", "draft"]
+  }
+]
+

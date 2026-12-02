@@ -1,0 +1,8 @@
+{
+  "$schema": "https://langgra.ph/schema.json",
+  "dependencies": ["."],
+  "graphs": {
+    "meridian": "./src/langgraph_agents_course/s07_production/lg_7_2.py:graph"
+  },
+  "env": ".env"
+}

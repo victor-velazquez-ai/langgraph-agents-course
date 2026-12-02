@@ -1,0 +1,36 @@
+[
+  {
+    "case_id": "MX-2048",
+    "shipment_id": "SHP-2048",
+    "customer_id": "C-104",
+    "carrier": "Northstar Freight",
+    "status": "delayed",
+    "delay_hours": 31,
+    "sla_hours": 18,
+    "last_scan": "Monterrey transfer hub",
+    "damage_reported": false
+  },
+  {
+    "case_id": "MX-2051",
+    "shipment_id": "SHP-2051",
+    "customer_id": "C-207",
+    "carrier": "Blue Mesa Parcel",
+    "status": "damaged",
+    "delay_hours": 7,
+    "sla_hours": 24,
+    "last_scan": "Cancun distribution center",
+    "damage_reported": true
+  },
+  {
+    "case_id": "MX-2057",
+    "shipment_id": "SHP-2057",
+    "customer_id": "C-104",
+    "carrier": "Northstar Freight",
+    "status": "in_transit",
+    "delay_hours": 0,
+    "sla_hours": 18,
+    "last_scan": "Merida linehaul",
+    "damage_reported": false
+  }
+]
+

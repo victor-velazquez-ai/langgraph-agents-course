@@ -1,0 +1,62 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langgraph-agents-course"
+version = "0.1.0"
+description = "Demos reproducibles del curso LangGraph y sistemas multi-agente"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+license = { text = "MIT" }
+authors = [{ name = "Victor Miguel Velazquez Espitia" }]
+dependencies = [
+  "langgraph==1.2.24",
+  "langchain==1.5.2",
+  "langchain-core==1.8.5",
+  "langchain-anthropic==1.7.13",
+  "langchain-openai==1.8.5",
+  "langchain-ollama==1.2.0",
+  "langgraph-checkpoint==4.3.2",
+  "langgraph-checkpoint-sqlite==3.1.3",
+  "langsmith==0.16.3",
+  "pydantic==2.14.4",
+  # Adaptadores comunitarios evaluados para la ruta opcional `claude-sub`.
+  # La fábrica usa ChatClaudeAgent; ClaudeCodeChatModel queda instalado para
+  # que el experimento sea reproducible y para documentar sus diferencias.
+  "langchain-claude-agent-sdk==0.2.0",
+  "langchain-claude-code==0.1.0",
+]
+
+[project.optional-dependencies]
+production = [
+  "embedded-postgres==18.6.3",
+  "langgraph-checkpoint-postgres==3.2.1",
+  "pgserver==0.1.4",
+  "psycopg[binary]==3.3.9",
+]
+dev = [
+  "langgraph-cli[inmem]==0.4.44",
+  "pytest==9.2.0",
+]
+
+[tool.uv]
+default-groups = ["dev"]
+
+[dependency-groups]
+dev = [
+  "langgraph-cli[inmem]==0.4.44",
+  "pytest==9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-config --strict-markers --basetemp=.pytest-tmp"
+markers = [
+  "live: usa un proveedor real y nunca corre dentro de make check",
+  "postgres: necesita una instancia Postgres real",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/langgraph_agents_course"]
+

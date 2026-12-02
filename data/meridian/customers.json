@@ -1,0 +1,24 @@
+[
+  {
+    "customer_id": "C-104",
+    "name": "Atlas Outdoor Supply",
+    "tier": "premium",
+    "preferred_channel": "email",
+    "language": "es-MX"
+  },
+  {
+    "customer_id": "C-207",
+    "name": "Harbor Home Goods",
+    "tier": "standard",
+    "preferred_channel": "sms",
+    "language": "en-US"
+  },
+  {
+    "customer_id": "C-999",
+    "name": "Pine Ridge Cycles",
+    "tier": "standard",
+    "preferred_channel": "phone",
+    "language": "en-US"
+  }
+]
+

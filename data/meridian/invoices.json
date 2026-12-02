@@ -1,0 +1,17 @@
+[
+  {
+    "invoice_id": "INV-7781",
+    "shipment_id": "SHP-2048",
+    "subtotal_usd": 7400,
+    "refund_requested_usd": 1850,
+    "status": "paid"
+  },
+  {
+    "invoice_id": "INV-7784",
+    "shipment_id": "SHP-2051",
+    "subtotal_usd": 930,
+    "refund_requested_usd": 310,
+    "status": "paid"
+  }
+]
+
